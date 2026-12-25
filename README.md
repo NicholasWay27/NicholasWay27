@@ -1,38 +1,38 @@
-# Applied statistics and analytics
+# Hi, I’m Nicholas
 
-I’m pursuing a Master of Applied Statistics at Penn State and expect to graduate in **May 2027**. I’m looking for full-time roles in data analytics, data science, applied statistics and financial analytics.
+I’m pursuing a **Master of Applied Statistics at Penn State** and expect to graduate in **May 2027**. I’m looking for full-time roles in analytics, data science, applied statistics and financial analytics.
 
-I work in **Python, SQL and R**. I like questions where the choice of benchmark, time window or experimental design can change a decision.
+I like finding out when a reasonable shortcut changes a decision. In one project, a simple ordering rule held up against a classifier. In another, reporting at month-end understated a repeat-order rate by nearly twelve percentage points.
 
-## Selected projects
+## Four decisions I investigated
 
-### [How much detail does a Treasury risk model need?](https://github.com/NicholasWay27/treasury-curve-risk)
+### [How much detail does a Treasury risk report need?](https://github.com/NicholasWay27/treasury-curve-risk)
 
-**Python · Principal component analysis · Financial risk**
+**Python · Principal component analysis**
 
-I fit a model to daily changes in eight Treasury yields from 2022 through 2024 and tested it on 2025. Three factors cut reconstruction error from **2.02 to 0.72 basis points** compared with assuming all yields move together.
+I fit a model to changes in eight Treasury yields from 2022 through 2024, then tested it on 2025. Three factors cut reconstruction error from **2.02 to 0.72 basis points** compared with a parallel shift. I’d still check the two-year yield separately.
 
-### [When is a repeat-order rate ready to report?](https://github.com/NicholasWay27/order-retention-sql)
+### [When is a repeat-order rate ready to publish?](https://github.com/NicholasWay27/order-retention-sql)
 
-**SQL · Cohort analysis · Reporting**
+**SQL · Cohort analysis**
 
-I replayed a dashboard day by day on simulated orders. Closing January’s cohort at month-end understated the 30-day repeat rate by **11.8 percentage points**. The SQL tracks when each customer has had 30 days of follow-up.
+I replayed January’s report one day at a time on simulated orders. The repeat rate for the same group rose from **12.42% to 24.22%** as their 30-day windows closed. The query counts how many customers have had all 30 days to return.
 
 ### [Which orders should a service team review?](https://github.com/NicholasWay27/customer-satisfaction-ml)
 
-**Python · Classification · Model validation**
+**Python · Classification**
 
-With review capacity capped at 10% of simulated orders, a simple ordering-channel rule found **939 low ratings** and logistic regression found **915**. The uncertainty in that comparison gave me little reason to recommend the more complex model.
+I gave a channel rule and logistic regression the same 2,011 review slots. On later simulated orders the rule found **939 low ratings** and the model found **915**. The ranking flipped for unseen customers, so I’d test the simpler rule first.
 
-### [Does water volume change the effect of heating time?](https://github.com/NicholasWay27/microwave-experimental-design)
+### [How does water volume change the effect of heating time?](https://github.com/NicholasWay27/microwave-experimental-design)
 
-**R · Blocked factorial experiment · Statistical inference**
+**R · Experimental design**
 
-Across 40 runs, the temperature gain from 20 extra seconds of heating was **13.16°F larger at 200 mL than at 400 mL**. I estimated the interaction and checked how much it changed when I left out each round.
+I compared the same four settings in ten rounds. Adding 20 seconds raised the temperature **13.16°F more at 200 mL than at 400 mL**. The difference stayed positive in every round.
 
-## More work
+## Two more ways to explore the work
 
-- [European energy imports](https://github.com/NicholasWay27/european-energy-analysis) — Which countries moved against the EU trend, and how did changes in imports affect the result?
-- [Service pilot dashboard](https://github.com/NicholasWay27/service-pilot-dashboard) — Explore how the decision changes with the queue, follow-up period and target in a simulated pilot.
+- [European energy imports](https://github.com/NicholasWay27/european-energy-analysis) — See how lower energy availability offset part of the decline in net imports.
+- [Service pilot dashboard](https://github.com/NicholasWay27/service-pilot-dashboard) — Vary the target and follow-up period in a simulated coaching pilot.
 
-My projects include independent extensions of Penn State coursework. Each linked repository explains the data source, my contribution and how to reproduce the reported results.
+These projects grew out of Penn State coursework and follow-up questions I explored for this portfolio. Each repository describes my role, the data and the checks behind the results.
